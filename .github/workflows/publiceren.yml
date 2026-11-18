@@ -1,0 +1,106 @@
+# Publiceert de site op Netlify (via een build hook).
+#
+# Waarom: op het gratis Netlify-plan kost elke build een deel van de credits per maand.
+# Opslaan in Pages CMS start daarom géén build meer (zie 'ignore' in netlify.toml).
+# Publiceren gaat via de knop "Site publiceren" in Pages CMS (zie .pages.yml), en als
+# vangnet elke nacht automatisch, maar alleen als er iets veranderd is.
+#
+# De workflow wacht tot de nieuwe versie echt online staat. Lukt dat niet (build mislukt), dan
+# wordt de run rood en komt er een melding onder Issues (GitHub mailt die naar de eigenaar).
+#
+# Nodig: repository secret NETLIFY_BUILD_HOOK (Netlify › Site configuration › Build & deploy ›
+# Build hooks).
+name: Site publiceren
+
+on:
+  workflow_dispatch:
+    inputs:
+      payload:
+        description: Gegevens van Pages CMS (niet nodig bij handmatig starten)
+        type: string
+        required: false
+  schedule:
+    - cron: "17 2 * * *" # elke nacht ± 04:17 Nederlandse tijd
+
+concurrency:
+  group: publiceren
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  SITE_URL: https://mootsie.nl
+  TITEL: "Publiceren is mislukt"
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+
+jobs:
+  publiceren:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Staat de nieuwste versie al online?
+        id: check
+        run: |
+          online=$(curl -fsSL "$SITE_URL/versie.txt?t=$(date +%s)" | tr -d '[:space:]' || true)
+          echo "Online: ${online:-onbekend} · nieuwste: $GITHUB_SHA"
+          echo "online=$online" >> "$GITHUB_OUTPUT"
+          if [ "$online" = "$GITHUB_SHA" ]; then
+            echo "De nieuwste versie staat al online; geen build nodig." >> "$GITHUB_STEP_SUMMARY"
+            echo "nodig=nee" >> "$GITHUB_OUTPUT"
+          else
+            echo "nodig=ja" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Netlify laten bouwen
+        if: steps.check.outputs.nodig == 'ja'
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+          WIE: ${{ github.event_name == 'schedule' && 'nachtelijke ronde' || 'knop in Pages CMS' }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "::error::Secret NETLIFY_BUILD_HOOK ontbreekt"; exit 1; fi
+          curl -fsS -X POST -d '{}' "$HOOK?trigger_title=$(printf 'Publiceren (%s)' "$WIE" | jq -sRr @uri)"
+          echo "Netlify bouwt de site; over ± 2 minuten staat hij online." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Wachten tot de nieuwe versie online staat
+        if: steps.check.outputs.nodig == 'ja'
+        env:
+          VOOR: ${{ steps.check.outputs.online }}
+        run: |
+          # Gelukt = de versie online is de nieuwste, of (als er tijdens het bouwen nog iets is
+          # opgeslagen) in elk geval een andere dan vóór het publiceren.
+          for i in $(seq 1 40); do
+            sleep 20
+            nu=$(curl -fsSL "$SITE_URL/versie.txt?t=$(date +%s)" | tr -d '[:space:]' || true)
+            if [ "$nu" = "$GITHUB_SHA" ] || { [ -n "$nu" ] && [ -n "$VOOR" ] && [ "$nu" != "$VOOR" ]; }; then
+              echo "Gelukt: de nieuwe versie staat online." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          done
+          echo "::error::Na ruim 13 minuten staat de nieuwe versie nog niet online; de build bij Netlify is waarschijnlijk mislukt."
+          exit 1
+
+      - name: Melding maken bij mislukken
+        if: failure()
+        run: |
+          {
+            echo "De site is **niet** bijgewerkt: publiceren is mislukt of duurde te lang."
+            echo "Online staat nog de vorige versie; wijzigingen uit het CMS zijn dus nog niet zichtbaar."
+            echo
+            echo "- Logboek van deze poging: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "- Foutmelding van de build: Netlify › project sweet-bublanina-5e210c › Deploys"
+          } > melding.md
+          nr=$(gh issue list --state open --json number,title --jq "[.[] | select(.title == \"$TITEL\")][0].number // empty")
+          if [ -n "$nr" ]; then
+            gh issue comment "$nr" --body-file melding.md
+          else
+            gh issue create --title "$TITEL" --body-file melding.md --assignee "$GITHUB_REPOSITORY_OWNER"
+          fi
+
+      - name: Opgeloste melding sluiten
+        if: success() && steps.check.outputs.nodig == 'ja'
+        run: |
+          nr=$(gh issue list --state open --json number,title --jq "[.[] | select(.title == \"$TITEL\")][0].number // empty")
+          if [ -n "$nr" ]; then gh issue close "$nr" --comment "Opgelost: publiceren is weer gelukt."; fi

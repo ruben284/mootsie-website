@@ -1,0 +1,194 @@
+# Pages CMS — beheeromgeving van mootsie.nl (https://app.pagescms.org)
+#
+# Elk veld hieronder komt overeen met een veld in content/home.json en een plek in src/index.html.
+# Pages CMS herschrijft het bestand bij opslaan vanuit dit formulier: een veld dat hier ontbreekt,
+# verdwijnt dus uit de inhoud. Voeg je een veld toe aan de site, zet het dan ook hier.
+#
+# Opslaan = een commit op main, maar nog geen nieuwe site. Online zetten gaat met de knop
+# "Site publiceren". Is een verplicht veld leeg, dan mislukt de build en blijft de vorige
+# versie online.
+
+settings:
+  commit:
+    identity: user
+    templates:
+      update: "Inhoud: {path} aangepast door {userName} (via Pages CMS)"
+
+# Knop in de zijbalk. Opslaan zet wijzigingen klaar; deze knop zet ze online (één build).
+# Vergeet je hem, dan publiceert de site 's nachts vanzelf. Zie .github/workflows/publiceren.yml.
+actions:
+  - name: publiceren
+    label: Site publiceren
+    workflow: publiceren.yml
+    ref: main
+    cancelable: false
+    confirm:
+      title: Site publiceren?
+      message: >-
+        Alle opgeslagen wijzigingen komen over ± 2 minuten online. Klik pas als je klaar bent
+        met deze ronde; elke publicatie kost een deel van het maandbudget van de hosting.
+        Vergeet je het, dan gebeurt het vannacht vanzelf.
+      button: Publiceren
+
+components:
+  # Blok met een kop en een stukje tekst
+  kopTekst:
+    type: object
+    fields:
+      - { name: titel, label: Kop, type: string, required: true }
+      - { name: tekst, label: Tekst, type: text, required: true }
+
+  # Gekleurd kaartje met een thema en een motietitel
+  themaKaart:
+    type: object
+    fields:
+      - { name: thema, label: Thema, type: string, required: true }
+      - { name: titel, label: Motie (kort), type: string, required: true }
+
+content:
+  - name: home
+    label: Homepage
+    type: file
+    path: content/home.json
+    format: json
+    fields:
+      - name: delen
+        label: Delen en zoekmachines
+        description: Titel en omschrijving die Google, WhatsApp en socials tonen bij de link mootsie.nl.
+        type: object
+        fields:
+          - { name: titel, label: Titel van de pagina, type: string, required: true }
+          - { name: omschrijving, label: Omschrijving (één of twee zinnen), type: text, required: true }
+
+      - name: menu
+        label: Menu bovenaan
+        type: object
+        fields:
+          - { name: hoe, label: Link 1, type: string, required: true }
+          - { name: uitgangspunten, label: Link 2, type: string, required: true }
+          - { name: over, label: Link 3, type: string, required: true }
+          - { name: download, label: Zwarte knop, type: string, required: true }
+
+      - name: hero
+        label: Bovenkant van de pagina
+        type: object
+        fields:
+          - { name: titel, label: Grote kop, type: string, required: true }
+          - { name: intro, label: Tekst onder de kop, type: text, required: true }
+          - { name: knop_download, label: Zwarte knop, type: string, required: true }
+          - name: knop_video
+            label: Witte knop (opent de video)
+            description: De tijd ernaast (0:40) staat vast in de pagina.
+            type: string
+            required: true
+          - { name: punt1, label: Vinkje 1, type: string, required: true }
+          - { name: punt2, label: Vinkje 2, type: string, required: true }
+          - { name: punt3, label: Vinkje 3, type: string, required: true }
+
+      - name: demo
+        label: Voorbeeldmotie in de telefoon
+        description: >-
+          De motie die in het loopje voorbijkomt. Vervang je de motie, pas dan ook de zetels aan.
+          Houd de teksten kort, anders passen ze niet in de telefoon.
+        type: object
+        fields:
+          - { name: thema, label: Thema, type: string, required: true }
+          - { name: titel, label: Titel van de motie, type: string, required: true }
+          - { name: datum, label: Regel met de stemdatum, type: string, required: true }
+          - { name: uitleg, label: Uitleg (één of twee zinnen), type: text, required: true }
+          - { name: voor1, label: Argument voor 1, type: string, required: true }
+          - { name: voor2, label: Argument voor 2, type: string, required: true }
+          - { name: tegen1, label: Argument tegen 1, type: string, required: true }
+          - { name: tegen2, label: Argument tegen 2, type: string, required: true }
+          - name: zetels_voor
+            label: Zetels voor
+            description: Bepaalt ook of er "Aangenomen" of "Verworpen" staat.
+            type: number
+            required: true
+            options: { min: 0, max: 150, step: 1 }
+          - name: zetels_tegen
+            label: Zetels tegen
+            description: Samen met de zetels voor hooguit 150.
+            type: number
+            required: true
+            options: { min: 0, max: 150, step: 1 }
+
+      - name: themas
+        label: Themakaartjes
+        description: De vijf gekleurde kaartjes onder de telefoon.
+        type: object
+        fields:
+          - { name: kaart1, label: Kaartje 1 (groen), component: themaKaart }
+          - { name: kaart2, label: Kaartje 2 (blauw), component: themaKaart }
+          - { name: kaart3, label: Kaartje 3 (geel), component: themaKaart }
+          - { name: kaart4, label: Kaartje 4 (roze), component: themaKaart }
+          - { name: kaart5, label: Kaartje 5 (paars), component: themaKaart }
+
+      - name: hoe
+        label: Hoe het werkt
+        type: object
+        fields:
+          - { name: label, label: Kleine regel boven de kop, type: string, required: true }
+          - { name: titel, label: Kop, type: string, required: true }
+          - name: stap1
+            label: Stap 1
+            type: object
+            fields:
+              - { name: titel, label: Kop, type: string, required: true }
+              - { name: tekst, label: Tekst, type: text, required: true }
+              - { name: label, label: Wit labeltje onderaan, type: string, required: true }
+          - { name: stap2, label: Stap 2, component: kopTekst }
+          - { name: stap3, label: Stap 3, component: kopTekst }
+
+      - name: match
+        label: Politieke match
+        description: De percentages van Partij A, B en C staan vast in de pagina.
+        type: object
+        fields:
+          - { name: label, label: Kleine regel boven de kop, type: string, required: true }
+          - { name: titel, label: Kop, type: string, required: true }
+          - { name: tekst, label: Tekst, type: text, required: true }
+          - { name: kaart_titel, label: Groene kaart · kop, type: string, required: true }
+          - { name: kaart_tekst, label: Groene kaart · regel eronder, type: string, required: true }
+
+      - name: uitgangspunten
+        label: Uitgangspunten
+        type: object
+        fields:
+          - { name: label, label: Kleine regel boven de kop, type: string, required: true }
+          - { name: titel, label: Kop, type: string, required: true }
+          - { name: punt1, label: Punt 1, component: kopTekst }
+          - { name: punt2, label: Punt 2, component: kopTekst }
+          - { name: punt3, label: Punt 3, component: kopTekst }
+
+      - name: over
+        label: Over Mootsie
+        type: object
+        fields:
+          - { name: label, label: Kleine regel boven de kop, type: string, required: true }
+          - { name: titel, label: Kop, type: string, required: true }
+          - { name: blok1, label: Wit blokje, component: kopTekst }
+          - { name: blok2, label: Geel blokje, component: kopTekst }
+          - { name: alinea1, label: Eerste alinea, type: text, required: true }
+          - { name: alinea2, label: Tweede alinea, type: text, required: true }
+
+      - name: download
+        label: Download (groene blok onderaan)
+        type: object
+        fields:
+          - { name: titel, label: Kop, type: string, required: true }
+          - { name: tekst, label: Tekst, type: text, required: true }
+          - { name: app_store_url, label: Link naar de App Store, type: string, required: true }
+          - { name: google_play_url, label: Link naar Google Play, type: string, required: true }
+          - { name: qr_titel, label: Bij de QR-code · kop, type: string, required: true }
+          - { name: qr_tekst, label: Bij de QR-code · tekst, type: text, required: true }
+
+      - name: voet
+        label: Voettekst
+        description: De regel "Mootsie is gebouwd door Civinc, in samenwerking met Check je stem" staat vast in de pagina.
+        type: object
+        fields:
+          - { name: copyright, label: Copyrightregel, type: string, required: true }
+          - { name: gegevens, label: Regel over gegevens, type: string, required: true }
+          - { name: contact_tekst, label: Contactregel (zonder het e-mailadres), type: string, required: true }
+          - { name: contact_email, label: E-mailadres, type: string, required: true }

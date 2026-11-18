@@ -1,0 +1,8 @@
+{
+  "name": "mootsie-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/bouwen.mjs"
+  }
+}

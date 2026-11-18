@@ -1,0 +1,123 @@
+{
+  "delen": {
+    "titel": "Mootsie | Stem mee met de Tweede Kamer",
+    "omschrijving": "Mootsie serveert je de meest spraakmakende moties, in begrijpelijke taal. Stem voor of tegen en ontdek welke partij het vaakst stemt zoals jij."
+  },
+  "menu": {
+    "hoe": "Hoe het werkt",
+    "uitgangspunten": "Uitgangspunten",
+    "over": "Over Mootsie",
+    "download": "Download"
+  },
+  "hero": {
+    "titel": "Stem mee met de Tweede Kamer",
+    "intro": "Mootsie serveert je de meest spraakmakende moties, in begrijpelijke taal. Stem voor of tegen en ontdek welke partij het vaakst stemt zoals jij.",
+    "knop_download": "Download de app",
+    "knop_video": "Hoe het werkt",
+    "punt1": "Gratis",
+    "punt2": "Anoniem stemmen",
+    "punt3": "Verwerkt in de EU"
+  },
+  "demo": {
+    "thema": "Digitaal",
+    "titel": "Camerabrillen verder verbieden",
+    "datum": "Kamer stemde op dinsdag 29 september",
+    "uitleg": "Met zo’n bril kun je mensen filmen zonder dat ze het merken. De motie wil het dragen ervan verder verbieden.",
+    "voor1": "Een verbod maakt de regels duidelijk",
+    "voor2": "De onrust is groot",
+    "tegen1": "Zo’n bril helpt blinde mensen juist",
+    "tegen2": "Er zijn al regels tegen misbruik",
+    "zetels_voor": 80,
+    "zetels_tegen": 70
+  },
+  "themas": {
+    "kaart1": {
+      "thema": "Zorg",
+      "titel": "Eigen risico bevriezen"
+    },
+    "kaart2": {
+      "thema": "Onderwijs",
+      "titel": "Gratis laptops op middelbare scholen onderzoeken"
+    },
+    "kaart3": {
+      "thema": "Verkeer",
+      "titel": "Verkeersboetes niet verhogen"
+    },
+    "kaart4": {
+      "thema": "Samenleving",
+      "titel": "Regenboogvlag bij de Tweede Kamer op Coming Out Day"
+    },
+    "kaart5": {
+      "thema": "Veiligheid",
+      "titel": "Gezichtsbedekking bij demonstraties verbieden"
+    }
+  },
+  "hoe": {
+    "label": "Hoe het werkt",
+    "titel": "Neem plaats in het parlement",
+    "stap1": {
+      "titel": "Elke week een selectie",
+      "tekst": "Je krijgt de meest recente en spraakmakende moties te zien.",
+      "label": "Deze week · 5 moties"
+    },
+    "stap2": {
+      "titel": "Stem voor of tegen",
+      "tekst": "Elke motie is samengevat in begrijpelijke taal, met argumenten voor en tegen uit het Kamerdebat of andere publieke uitingen. Je stemt volledig anoniem."
+    },
+    "stap3": {
+      "titel": "Vergelijk met de Kamer",
+      "tekst": "Direct na je stem zie je hoe de Tweede Kamer stemde en welke partijen het met je eens waren. Zo zie je gaandeweg met wie je écht het best matcht."
+    }
+  },
+  "match": {
+    "label": "Politieke match",
+    "titel": "Ontdek waar je écht staat",
+    "tekst": "Zie welke partijen het vaakst stemmen zoals jij. Je match verandert mee met elke stem die je uitbrengt. Niet op basis van stellingen, maar op basis van stemmingen die echt in de Tweede Kamer plaatsvonden. De uitkomst kan je zomaar verrassen.",
+    "kaart_titel": "Jouw politieke match",
+    "kaart_tekst": "Partijen die het vaakst stemmen zoals jij"
+  },
+  "uitgangspunten": {
+    "label": "De uitgangspunten",
+    "titel": "Neutraal, veilig en zorgvuldig geselecteerd",
+    "punt1": {
+      "titel": "Beide kanten van het verhaal",
+      "tekst": "Mootsie is politiek neutraal. Bij elke motie staan de argumenten voor en tegen, zoals ze in een Kamerdebat of in andere publieke uitingen zijn genoemd."
+    },
+    "punt2": {
+      "titel": "Anoniem en binnen de EU",
+      "tekst": "Je stemt anoniem en zonder account. Alle gegevens worden binnen de EU verwerkt en je kunt ze op elk moment zelf wissen."
+    },
+    "punt3": {
+      "titel": "Een selectie per week",
+      "tekst": "Mootsie selecteert elke week de moties die je te zien krijgt. Bij nieuwe moties krijg je maximaal enkele keren per week een melding."
+    }
+  },
+  "over": {
+    "label": "Over Mootsie",
+    "titel": "Waarom we Mootsie hebben gemaakt",
+    "blok1": {
+      "titel": "De Tweede Kamer",
+      "tekst": "Honderden moties per week, geschreven in vaktaal"
+    },
+    "blok2": {
+      "titel": "Jij",
+      "tekst": "De moties die voor jou interessant zijn, in begrijpelijke taal"
+    },
+    "alinea1": "De kloof tussen wat er in de Tweede Kamer gebeurt en wat wij daarvan meekrijgen is enorm. Moties zijn de basis van onze democratie. Er worden er gemiddeld honderden per week ingediend. Maar ze zijn geschreven in parlementaire vaktaal, lastig te vinden en komen nauwelijks in het nieuws. Terwijl het vaak gaat over thema’s die voor ons allemaal relevant zijn, direct of indirect.",
+    "alinea2": "Mootsie is onze manier om een brug te slaan tussen de Tweede Kamer en de rest van Nederland. Stem mee op moties in begrijpelijke taal, kijk wat de Kamer vindt en ontdek met welke partij jij, letterlijk, de meeste overeenstemming hebt."
+  },
+  "download": {
+    "titel": "Doe je mee?",
+    "tekst": "Download Mootsie en stem deze week nog mee over echte Kamermoties.",
+    "app_store_url": "https://apps.apple.com/nl/app/mootsie-tweede-kamer-moties/id6771094722?l=en-GB",
+    "google_play_url": "https://play.google.com/store/apps/details?id=nl.mootsie.app",
+    "qr_titel": "Zit je op je computer?",
+    "qr_tekst": "Scan de code met je telefoon. Je komt vanzelf in de juiste store uit."
+  },
+  "voet": {
+    "copyright": "© 2026 Mootsie",
+    "gegevens": "Al je gegevens worden binnen de EU verwerkt",
+    "contact_tekst": "Contact opnemen? Stuur ons een mailtje op",
+    "contact_email": "hello@civinc.co"
+  }
+}

@@ -1,0 +1,10 @@
+[build]
+  command = "node scripts/bouwen.mjs"
+  publish = "dist"
+  # Opslaan in Pages CMS start geen build (elke build kost credits op het gratis plan).
+  # Publiceren gaat via de knop "Site publiceren" in het CMS (build hook; die negeert deze regel).
+  # Code-wijzigingen bouwen wel gewoon automatisch.
+  ignore = "bash scripts/netlify-overslaan.sh"
+
+[build.environment]
+  NODE_VERSION = "22"
