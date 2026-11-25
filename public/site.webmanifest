@@ -1,0 +1,8 @@
+{
+  "name": "Mootsie",
+  "short_name": "Mootsie",
+  "icons": [{ "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }],
+  "theme_color": "#F7F5F1",
+  "background_color": "#F7F5F1",
+  "display": "browser"
+}
