@@ -85,7 +85,7 @@
     },
     "punt2": {
       "titel": "Zonder account, opgeslagen in Nederland",
-      "tekst": "Je stemt zonder account, naam of e-mailadres. Je gegevens staan op onze eigen server in Nederland en je kunt ze op elk moment zelf wissen."
+      "tekst": "Je stemt zonder account, naam of e-mailadres. Je gegevens worden in Nederland opgeslagen en je kunt ze op elk moment zelf wissen."
     },
     "punt3": {
       "titel": "Een selectie per week",
@@ -116,7 +116,7 @@
   },
   "voet": {
     "copyright": "© 2026 Mootsie",
-    "gegevens": "Je gegevens staan op onze server in Nederland",
+    "gegevens": "Je gegevens worden in Nederland opgeslagen",
     "contact_tekst": "Contact opnemen? Stuur ons een mailtje op",
     "contact_email": "hello@civinc.co"
   }
