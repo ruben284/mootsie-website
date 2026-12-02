@@ -9,10 +9,10 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#F7F5F1">
 <title>Privacyverklaring | Mootsie</title>
-<meta name="description" content="De privacyverklaring van Mootsie. Anoniem gebruik, gegevens binnen de EU en geen advertentietrackers.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+<meta name="description" content="De privacyverklaring van Mootsie. Stemmen zonder account, gegevens in Nederland en geen trackers.">
+<link rel="preload" href="/fonts/open-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#F7F5F1;color:#161616;font-family:'Open Sans',system-ui,sans-serif;font-size:17px;line-height:1.65}
@@ -96,16 +96,17 @@ a{text-decoration:none}
   <div class="container">
     <span class="tag">Privacy</span>
     <h1>Privacyverklaring Mootsie</h1>
-    <div class="version">Versie 1.2 · 17 november 2026<span class="no-print"> · <a href="/privacy/Mootsie_Privacyverklaring.pdf" download>Download als PDF</a></span></div>
+    <div class="version">Versie 1.3 · 2 december 2026<span class="no-print"> · <a href="/privacy/Mootsie_Privacyverklaring.pdf" download>Download als PDF</a></span></div>
 
     <div class="intro-box">
       <h2 class="intro-title">In het kort</h2>
-      <p>Mootsie is met privacy als uitgangspunt gebouwd. Je stemt op echte moties uit de Tweede Kamer, op basis van jouw voorkeursthema's. Eerst stem je zelf, en pas daarna zie je hoe de partijen hebben gestemd. Zo bouw je een eerlijk beeld op van welke partijen bij jou passen.</p>
+      <p>Mootsie is met privacy als uitgangspunt gebouwd. Je stemt op echte moties uit de Tweede Kamer. Eerst stem je zelf, en pas daarna zie je hoe de partijen hebben gestemd. Zo bouw je een eerlijk beeld op van welke partijen bij jou passen.</p>
       <p>Wat dat privacy-first ontwerp concreet betekent:</p>
       <ul>
-        <li>Je gebruikt Mootsie anoniem. Geen naam, geen e-mailadres, geen wachtwoord.</li>
-        <li>Al je gegevens worden in Europa (Duitsland) verwerkt en opgeslagen, onder de AVG.</li>
-        <li>We verkopen niets en gebruiken je gegevens niet voor advertenties. Er zitten geen advertentietrackers in de app.</li>
+        <li>Je stemt zonder account, naam, e-mailadres of wachtwoord.</li>
+        <li>Je stemmen bewaren we onder een code die we niet aan jou of je toestel kunnen koppelen zonder een geheime sleutel. Die sleutel staat los van de database.</li>
+        <li>Je gegevens worden opgeslagen op onze eigen server in Nederland, onder de AVG.</li>
+        <li>We verkopen niets en gebruiken je gegevens niet voor advertenties. Er zitten geen trackers of analysediensten in de app.</li>
         <li>Je stemgedrag wordt niet gedeeld met derden.</li>
       </ul>
       <p style="margin-bottom:0">We verzamelen bewust zo weinig mogelijk. Hieronder leggen we precies uit welke gegevens dat zijn en wat we ermee doen.</p>
@@ -128,103 +129,115 @@ a{text-decoration:none}
       <h2>3. Welke gegevens verzamelen we?</h2>
       <p><strong>Gegevens die je zelf aanmaakt in de app</strong></p>
       <ul>
-        <li>De thema's die je belangrijk vindt (bijvoorbeeld klimaat, zorg of onderwijs).</li>
-        <li>Of je meldingen wilt ontvangen (maximaal enkele keren per week).</li>
         <li>Je stemkeuzes op moties: Voor, Tegen of Onthouden.</li>
         <li>Of je een motie als 'extra belangrijk' hebt gemarkeerd.</li>
-        <li>Afgeleide statistieken, zoals je totale aantal stemmen, hoeveel weken je actief bent en je meest gestemde thema.</li>
+        <li>Of je meldingen wilt ontvangen.</li>
+        <li>Het moment waarop je toestemming gaf voor het verwerken van je stemkeuzes.</li>
+        <li>Moties die je bewaart. Die staan alleen op je eigen toestel, niet op onze server.</li>
+      </ul>
+      <p><strong>Gegevens die we daaruit afleiden</strong></p>
+      <ul>
         <li>Je persoonlijke match-percentages met partijen, berekend op basis van je stemgedrag.</li>
+        <li>Statistieken zoals je totale aantal stemmen, hoeveel weken je actief bent en het thema waarover je het vaakst stemde.</li>
       </ul>
       <p><strong>Gegevens die automatisch ontstaan bij gebruik</strong></p>
       <ul>
-        <li>Een anonieme sessie: een technische code waarmee de app jouw gegevens aan jouw apparaat koppelt, zonder dat we weten wie je bent.</li>
-        <li>Als je meldingen aanzet: een technische pushtoken van je apparaat, zodat we een melding kunnen sturen.</li>
-        <li>Technische foutmeldingen en gebruiksstatistieken (zie hoofdstuk 5), uitsluitend om de app te laten werken, te verbeteren en veilig te houden. Deze zijn niet tot een persoon te herleiden.</li>
+        <li>Een willekeurige code voor je toestel (een sessie zonder account), zodat de app je gegevens terugvindt zonder dat we weten wie je bent.</li>
+        <li>Welke moties je te zien kreeg, oversloeg of beantwoordde, en wanneer. Zo weten we welke moties nog voor je openstaan.</li>
+        <li>Wanneer je de app voor het laatst gebruikte. Dat hebben we nodig voor de bewaartermijn (zie hoofdstuk 10).</li>
+        <li>Je IP-adres en technische gegevens over je toestel, zoals het besturingssysteem. Die ontvangt onze server bij elke verbinding, en hij kan er een land uit afleiden. We gebruiken ze alleen om de verbinding te laten werken en misbruik tegen te gaan.</li>
+        <li>Als je meldingen aanzet: een technische code van je toestel (pushtoken), en wanneer we je een melding stuurden.</li>
       </ul>
       <p><strong>Wat we niet verzamelen</strong></p>
       <ul>
         <li>Geen naam, e-mailadres, telefoonnummer of wachtwoord.</li>
-        <li>Geen locatiegegevens.</li>
+        <li>Geen locatie van je toestel (zoals GPS).</li>
         <li>Geen gegevens uit je adresboek, foto's of andere apps.</li>
-        <li>Geen gegevens voor advertenties of commerciële profielen.</li>
+        <li>Geen gegevens voor advertenties of commerciële profielen. De app bevat geen analyse- of trackingdiensten.</li>
       </ul>
 
       <h2>4. Je politieke voorkeur</h2>
       <p>Je stemkeuzes zeggen iets over je politieke opvattingen. De AVG merkt dit aan als een bijzonder persoonsgegeven: een gevoelige categorie met extra strenge regels. Ons hele ontwerp is daarop ingericht:</p>
       <ul>
         <li>We verwerken je politieke voorkeur alleen om de app te laten werken, door jou moties te tonen en je match met partijen te berekenen.</li>
-        <li>We koppelen deze gegevens niet aan een naam of identiteit. Je gebruikt de app anoniem.</li>
+        <li>We koppelen deze gegevens niet aan een naam of identiteit. We bewaren je stemmen onder een afgeleide code (zie hoofdstuk 7).</li>
         <li>We delen ze niet met derden, en gebruiken ze niet voor reclame, verkoop of onderzoek.</li>
       </ul>
 
       <h2>5. Waarvoor gebruiken we je gegevens?</h2>
       <ul>
-        <li>De app laten werken. We tonen passende moties op basis van je thema's en berekenen je persoonlijke match met partijen.</li>
-        <li>Meldingen sturen, maximaal enkele keren per week, alleen als je meldingen hebt aangezet.</li>
-        <li>De app verbeteren en veilig houden. Hiervoor gebruiken we technische foutmeldingen (crashes) en algemene gebruiksstatistieken, uitsluitend om problemen op te lossen, de app te verbeteren en misbruik tegen te gaan. We gebruiken hiervoor Sentry, dat het platform scant op bugs en beveiligingslekken. Deze gegevens zijn niet tot een persoon te herleiden.</li>
+        <li>De app laten werken. We tonen je de moties van de week, onthouden welke je al hebt beantwoord en berekenen je persoonlijke match met partijen.</li>
+        <li>Meldingen sturen, alleen als je meldingen hebt aangezet: hooguit één melding als de nieuwe selectie klaarstaat, en hooguit één herinnering later in de week.</li>
+        <li>De app veilig houden. We gebruiken je IP-adres en technische gegevens om verbindingen af te handelen en misbruik tegen te gaan, zoals te veel verzoeken achter elkaar.</li>
+        <li>Je gegevens wissen als je de app lange tijd niet gebruikt (zie hoofdstuk 10).</li>
       </ul>
       <p>We gebruiken je gegevens niet om je te identificeren, om je buiten de app te volgen, of om geautomatiseerde beslissingen over jou te nemen.</p>
 
       <h2>6. Op basis van welke regel mogen we dit? (grondslag)</h2>
-      <p>Voor je politieke voorkeur (je stemkeuzes) vragen we je uitdrukkelijke toestemming. Bij het eerste gebruik geef je daar één keer bewust akkoord voor. Je kunt die toestemming altijd intrekken (zie hoofdstuk 12); daarna verwerken we die gegevens niet langer.</p>
+      <p>Voor je politieke voorkeur (je stemkeuzes) vragen we je uitdrukkelijke toestemming. Bij het eerste gebruik geef je daar één keer bewust akkoord voor. Je kunt die toestemming altijd intrekken door je gegevens te wissen (zie hoofdstuk 12); daarna verwerken we die gegevens niet langer.</p>
       <p>Voor meldingen geldt je toestemming: je zet ze zelf aan en weer uit.</p>
-      <p>Voor technische foutmeldingen en beveiliging baseren we ons op ons gerechtvaardigd belang om de app te laten werken en veilig te houden. We houden die gegevens zo beperkt en onpersoonlijk mogelijk.</p>
+      <p>Voor je IP-adres, technische gegevens en beveiliging baseren we ons op ons gerechtvaardigd belang om de app te laten werken en veilig te houden. We houden die gegevens zo beperkt mogelijk en bewaren ze kort.</p>
 
-      <h2>7. Hoe werkt anoniem gebruik?</h2>
-      <p>Mootsie werkt zonder account. Bij je eerste gebruik maakt de app een anonieme sessie aan: een technische code die aan jouw apparaat is gekoppeld. Daarmee onthouden we jouw thema's, stemkeuzes en statistieken, zonder dat we weten wie je bent.</p>
-      <p>Dat betekent dat we jouw gegevens niet aan een persoon, naam of e-mailadres kunnen koppelen. Als je de app verwijdert of je lokale gegevens wist, kunnen wij niet achterhalen welke gegevens van jou waren.</p>
+      <h2>7. Hoe werkt gebruik zonder account?</h2>
+      <p>Mootsie werkt zonder account. Bij je eerste gebruik maakt de app een sessie aan met een willekeurige code die aan je toestel is gekoppeld. We vragen niet wie je bent.</p>
+      <p>Je stemmen bewaren we niet onder die code. We bewaren ze onder een tweede code, die daarvan is afgeleid met een geheime sleutel. Die sleutel staat niet in de database en niet in de backups. Wie de database of een backup in handen krijgt, kan je stemmen dus niet aan je toestel koppelen.</p>
+      <p>Je gegevens zijn daarmee niet volledig anoniem. Met de code op je toestel vindt de app ze terug, en daarom vallen ze nog onder de AVG. We kunnen ze alleen niet aan je naam, e-mailadres of telefoonnummer koppelen, want die hebben we niet.</p>
 
       <h2>8. Wie verwerkt je gegevens namens ons?</h2>
-      <p>Om de app te laten werken, gebruiken we een klein aantal zorgvuldig gekozen technische partijen. Met partijen die persoonsgegevens namens ons verwerken, sluiten we een verwerkersovereenkomst.</p>
+      <p>De app draait op software die we zelf beheren (Appwrite, open source) op een eigen server. Daarnaast gebruiken we een klein aantal technische partijen. Met partijen die persoonsgegevens namens ons verwerken, sluiten we een verwerkersovereenkomst.</p>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Partij</th><th>Waarvoor</th><th>Waar</th></tr></thead>
+          <thead><tr><th>Partij</th><th>Waarvoor</th><th>Welke gegevens</th></tr></thead>
           <tbody>
-            <tr><td>Hetzner (Duitsland)</td><td>Servers waarop de app en database draaien</td><td>Duitsland (EU)</td></tr>
-            <tr><td>Appwrite (zelf-gehost door ons op Hetzner)</td><td>Authenticatie, database en server-side logica</td><td>Duitsland (EU)</td></tr>
-            <tr><td>Sentry</td><td>Het monitoren van fouten en het scannen op bugs en beveiligingslekken</td><td>Verwerkt geen stemgegevens</td></tr>
-            <tr><td>Expo</td><td>Alleen als je meldingen aanzet: het versturen van pushberichten</td><td>Verwerkt geen stemgegevens</td></tr>
-            <tr><td>Anthropic (Claude API)</td><td>Het begrijpelijk samenvatten van moties en het opstellen van argumenten</td><td>Verwerkt geen gebruikersgegevens</td></tr>
+            <tr><td>TransIP (Nederland)</td><td>De server waarop de app en de database draaien</td><td>Alle gebruikersgegevens, opgeslagen in Nederland</td></tr>
+            <tr><td>Apple (Apple Push Notification service)</td><td>Alleen als je op een iPhone meldingen aanzet: het afleveren van meldingen</td><td>Je pushtoken en de tekst van de melding. Geen stemkeuzes.</td></tr>
+            <tr><td>Anthropic (Claude API)</td><td>Het begrijpelijk samenvatten van moties en het opstellen van argumenten</td><td>Alleen openbare teksten. Geen gebruikersgegevens.</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Over de AI: de AI (Claude) wordt alleen gebruikt om openbare Tweede Kamer-teksten (moties en debatverslagen) samen te vatten en te verrijken. Dit gebeurt op onze server, los van gebruikers. Jouw stemgedrag wordt nooit naar de AI gestuurd, dus de AI verwerkt geen enkel persoonsgegeven van jou.</p>
+      <p>Over de AI: de AI (Claude) wordt alleen gebruikt om openbare Tweede Kamer-teksten (moties en debatverslagen) en nieuwsberichten samen te vatten en te verrijken. Dit gebeurt op onze server, los van gebruikers. Jouw stemgedrag wordt nooit naar de AI gestuurd, dus de AI verwerkt geen enkel persoonsgegeven van jou.</p>
       <p>We verkopen je gegevens nooit en delen ze niet met adverteerders, dataverzamelaars of politieke partijen.</p>
 
       <h2>9. Waar staan je gegevens?</h2>
-      <p>Alle gebruikersgegevens worden binnen de Europese Unie verwerkt en opgeslagen. De servers (Hetzner) en de database (Appwrite) staan in Duitsland, volledig onder de AVG. Voor het samenvatten van openbare Kamerteksten gebruiken we de AI van Anthropic (Claude); daar gaan geen gebruikersgegevens naartoe (zie hoofdstuk 8).</p>
+      <p>Je gegevens worden opgeslagen en verwerkt op onze server in Nederland, volledig onder de AVG. Ook de versleutelde backups blijven binnen de Europese Unie.</p>
+      <p>Er is één uitzondering. Zet je op een iPhone meldingen aan, dan lopen die via Apple. Apple ontvangt daarvoor je pushtoken en de tekst van de melding, en kan die ook buiten de Europese Unie verwerken, onder meer in de Verenigde Staten. Je stemkeuzes gaan nooit naar Apple. Wil je dit niet, laat meldingen dan uit; de app werkt verder hetzelfde.</p>
+      <p>Voor het samenvatten van openbare Kamerteksten gebruiken we de AI van Anthropic (Claude); daar gaan geen gebruikersgegevens naartoe (zie hoofdstuk 8).</p>
 
       <h2>10. Hoe lang bewaren we je gegevens?</h2>
-      <p>We bewaren je gegevens zolang je de app op je telefoon hebt staan. We verwijderen ze niet zelf na een vooraf bepaalde termijn. Zolang de app er staat, blijft je profiel gewoon werken.</p>
-      <p>Je houdt zelf de controle: verwijder je je profiel in de app of verwijder je de app, dan worden al je gegevens verwijderd. Dat gaan wij niet voor je doen.</p>
-      <p>Technische foutmeldingen vallen hierbuiten: die zijn niet tot een persoon te herleiden en niet gevoelig. We gebruiken ze alleen om de app te laten werken en veilig te houden.</p>
+      <p>We bewaren je gegevens zolang je Mootsie gebruikt. Gebruik je de app 12 maanden niet, dan wissen we automatisch al je gegevens, ook je sessie. Open je de app daarna opnieuw, dan begin je met een leeg profiel.</p>
+      <p>Je kunt je gegevens ook direct zelf wissen, met "Mijn gegevens wissen" in je profiel. Dan verdwijnen je stemmen, je stemhistorie, je voorkeuren en je meldingsgegevens meteen.</p>
+      <p>Let op: alleen de app van je telefoon verwijderen wist niets op onze server. Je gegevens blijven dan staan tot de termijn van 12 maanden voorbij is. We kunnen ze ook niet op een andere manier voor je terugvinden, omdat we niet weten welke gegevens van jou zijn. Wis je gegevens daarom eerst in de app als je wilt dat ze direct weg zijn.</p>
+      <p>Gewiste gegevens staan daarna nog hooguit 30 dagen in onze versleutelde backups. Daarna zijn ze definitief verdwenen.</p>
+      <p>Logbestanden met je IP-adres bewaren we hooguit 14 dagen.</p>
 
       <h2>11. Leeftijd</h2>
       <p>Mootsie is bedoeld voor gebruikers van 16 jaar en ouder. Deze grens sluit aan bij de leeftijd waarop je in Nederland zelfstandig toestemming mag geven voor de verwerking van je gegevens.</p>
-      <p>Omdat Mootsie anoniem werkt, vragen we geen geboortedatum en verwerken we dus geen leeftijdsgegevens.</p>
+      <p>We vragen geen geboortedatum en verwerken dus geen leeftijdsgegevens.</p>
 
       <h2>12. Je rechten</h2>
       <p>Onder de AVG heb je recht op inzage, correctie, verwijdering, beperking, bezwaar, overdraagbaarheid en het intrekken van je toestemming.</p>
-      <p>Veel hiervan regel je direct in de app: je past je thema's aan, zet meldingen uit en wist je gegevens.</p>
-      <p>Omdat je Mootsie anoniem gebruikt, kunnen we je niet als persoon herkennen. Daardoor kunnen we een verzoek soms niet aan specifieke gegevens koppelen. In dat geval beheer of wis je je gegevens rechtstreeks in de app. Dit is toegestaan onder de AVG (artikel 11): we bewaren geen extra gegevens alleen om je te kunnen identificeren.</p>
+      <p>Veel hiervan regel je direct in de app: je ziet je stemmen en je match, zet meldingen uit en wist al je gegevens met "Mijn gegevens wissen". Daarmee trek je ook je toestemming in.</p>
+      <p>Omdat we niet weten wie je bent, kunnen we een verzoek per e-mail meestal niet aan jouw gegevens koppelen. In dat geval beheer of wis je je gegevens rechtstreeks in de app. Dit is toegestaan onder de AVG (artikel 11): we bewaren geen extra gegevens alleen om je te kunnen identificeren.</p>
       <p>Kom je er niet uit in de app? Neem dan contact op via het e-mailadres in hoofdstuk 1.</p>
 
       <h2>13. Cookies en trackers</h2>
-      <p>De Mootsie-app gebruikt geen advertentietrackers en geen reclamecookies. We volgen je niet over andere apps of websites. De enige technische gegevens die we gebruiken, zijn de gegevens die nodig zijn om de app te laten werken en veilig te houden.</p>
+      <p>De Mootsie-app gebruikt geen cookies voor advertenties, geen trackers en geen analysediensten. We volgen je niet over andere apps of websites. De enige technische gegevens die we gebruiken, zijn de gegevens die nodig zijn om de app te laten werken en veilig te houden.</p>
 
       <h2>14. Beveiliging</h2>
       <p>We beschermen je gegevens met passende technische en organisatorische maatregelen, waaronder:</p>
       <ul>
-        <li>Toegangsbeperking op databaseniveau (Row Level Security): gebruikers kunnen alleen hun eigen gegevens benaderen.</li>
-        <li>Versleutelde verbindingen tussen de app en onze servers.</li>
-        <li>Rate limiting en invoercontrole op onze server-functies om misbruik tegen te gaan.</li>
+        <li>Je stemmen staan onder een afgeleide code, met een sleutel die los van de database en de backups wordt bewaard.</li>
+        <li>Toegangsbeperking in de database: je stemmen zijn alleen via onze eigen serverfuncties te lezen, en de app ziet alleen jouw eigen gegevens.</li>
+        <li>Versleutelde verbindingen tussen de app en onze server.</li>
+        <li>Bescherming tegen misbruik, zoals een limiet op het aantal verzoeken, en controle van alle invoer op de server.</li>
+        <li>Versleutelde backups, opgeslagen binnen de EU.</li>
         <li>Server-side verwerking van gevoelige onderdelen (zoals de AI-sleutel), zodat die nooit in de app zelf zitten.</li>
-        <li>Opslag binnen de EU (Duitsland), onder de AVG.</li>
+        <li>Tweestapsverificatie voor iedereen die toegang heeft tot het beheer.</li>
       </ul>
       <p>Geen enkel systeem is volledig veilig, maar we werken de beveiliging voortdurend bij.</p>
 
       <h2>15. Wijzigingen in deze verklaring</h2>
-      <p>We kunnen deze verklaring aanpassen, bijvoorbeeld als de app verandert of de wet dat vraagt. De meest recente versie vind je altijd in de app. Bij belangrijke wijzigingen laten we het je weten.</p>
+      <p>We kunnen deze verklaring aanpassen, bijvoorbeeld als de app verandert of de wet dat vraagt. De meest recente versie staat altijd op mootsie.nl/privacy, en je opent haar vanuit de app. Bij belangrijke wijzigingen laten we het je weten.</p>
 
       <h2>16. Klacht indienen</h2>
       <p>Ben je het niet eens met hoe we met je gegevens omgaan? Neem eerst contact met ons op. Je hebt daarnaast altijd het recht om een klacht in te dienen bij de Nederlandse toezichthouder:</p>
