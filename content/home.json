@@ -15,8 +15,8 @@
     "knop_download": "Download de app",
     "knop_video": "Hoe het werkt",
     "punt1": "Gratis",
-    "punt2": "Anoniem stemmen",
-    "punt3": "Verwerkt in de EU"
+    "punt2": "Zonder account stemmen",
+    "punt3": "Opgeslagen in Nederland"
   },
   "demo": {
     "thema": "Digitaal",
@@ -62,7 +62,7 @@
     },
     "stap2": {
       "titel": "Stem voor of tegen",
-      "tekst": "Elke motie is samengevat in begrijpelijke taal, met argumenten voor en tegen uit het Kamerdebat of andere publieke uitingen. Je stemt volledig anoniem."
+      "tekst": "Elke motie is samengevat in begrijpelijke taal, met argumenten voor en tegen uit het Kamerdebat of andere publieke uitingen. Je stemt zonder account."
     },
     "stap3": {
       "titel": "Vergelijk met de Kamer",
@@ -84,8 +84,8 @@
       "tekst": "Mootsie is politiek neutraal. Bij elke motie staan de argumenten voor en tegen, zoals ze in een Kamerdebat of in andere publieke uitingen zijn genoemd."
     },
     "punt2": {
-      "titel": "Anoniem en binnen de EU",
-      "tekst": "Je stemt anoniem en zonder account. Alle gegevens worden binnen de EU verwerkt en je kunt ze op elk moment zelf wissen."
+      "titel": "Zonder account, opgeslagen in Nederland",
+      "tekst": "Je stemt zonder account, naam of e-mailadres. Je gegevens staan op onze eigen server in Nederland en je kunt ze op elk moment zelf wissen."
     },
     "punt3": {
       "titel": "Een selectie per week",
@@ -116,7 +116,7 @@
   },
   "voet": {
     "copyright": "© 2026 Mootsie",
-    "gegevens": "Al je gegevens worden binnen de EU verwerkt",
+    "gegevens": "Je gegevens staan op onze server in Nederland",
     "contact_tekst": "Contact opnemen? Stuur ons een mailtje op",
     "contact_email": "hello@civinc.co"
   }
