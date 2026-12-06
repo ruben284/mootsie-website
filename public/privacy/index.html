@@ -152,11 +152,12 @@ a{text-decoration:none}
           <tbody>
             <tr><td>TransIP (Nederland)</td><td>De server en de database</td><td>Alles uit hoofdstuk 2</td></tr>
             <tr><td>Apple</td><td>Meldingen afleveren op een iPhone, alleen als je ze aanzet</td><td>Je pushtoken en de tekst van de melding, mogelijk ook buiten de EU. Geen stemmen.</td></tr>
+            <tr><td>Google (Firebase Cloud Messaging)</td><td>Meldingen afleveren op Android, alleen als je ze aanzet</td><td>Je pushtoken en de tekst van de melding, mogelijk ook buiten de EU. Geen stemmen.</td></tr>
             <tr><td>Anthropic (Claude)</td><td>Moties en debatten begrijpelijk samenvatten</td><td>Alleen openbare teksten. Geen gegevens van gebruikers.</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Met TransIP hebben we een verwerkersovereenkomst. Op Android stuurt de app (nog) geen meldingen; daar gaat dus niets naar Google. Tik je op een nieuwsbericht in de app, dan open je de site van dat medium; daar geldt hun privacybeleid. De app laadt zelf geen afbeeldingen van nieuwssites.</p>
+      <p>Met TransIP hebben we een verwerkersovereenkomst. Op Android maakt de app bij het opstarten al een pushtoken aan bij Google, ook als je meldingen uit hebt; zonder meldingen sturen we daar verder niets heen. Tik je op een nieuwsbericht in de app, dan open je de site van dat medium; daar geldt hun privacybeleid. De app laadt zelf geen afbeeldingen van nieuwssites.</p>
 
       <h2>6. Je gegevens wissen</h2>
       <p>Met &ldquo;Mijn gegevens wissen&rdquo; in je profiel wis je in &eacute;&eacute;n keer je stemmen op je telefoon en alles wat bij je toestel op onze server staat. Je stemmen in de uitslag per motie blijven meetellen, maar die zijn niet naar jou te herleiden, ook niet door ons.</p>
