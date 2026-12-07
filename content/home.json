@@ -7,7 +7,8 @@
     "hoe": "Hoe het werkt",
     "uitgangspunten": "Uitgangspunten",
     "over": "Over Mootsie",
-    "download": "Download"
+    "download": "Download",
+    "privacy": "Privacy"
   },
   "hero": {
     "titel": "Stem mee met de Tweede Kamer",
@@ -15,8 +16,7 @@
     "knop_download": "Download de app",
     "knop_video": "Hoe het werkt",
     "punt1": "Gratis",
-    "punt2": "Zonder account stemmen",
-    "punt3": "Opgeslagen in Nederland"
+    "punt2": "Volledig anoniem"
   },
   "demo": {
     "thema": "Digitaal",
@@ -56,23 +56,25 @@
     "label": "Hoe het werkt",
     "titel": "Neem plaats in het parlement",
     "stap1": {
-      "titel": "Elke week een selectie",
-      "tekst": "Je krijgt de meest recente en spraakmakende moties te zien.",
-      "label": "Deze week · 5 moties"
+      "titel": "Elke week een zorgvuldige selectie",
+      "tekst": "Wij kiezen elke week de meest spraakmakende moties. AI helpt ons uitzoeken wat partijen erover zeiden: in het Kamerdebat, in persberichten en in het nieuws, altijd met bron. Wij controleren elk argument en passen het aan waar nodig.",
+      "proces1": "Selectie",
+      "proces2": "Bronnen",
+      "proces3": "Controle"
     },
     "stap2": {
       "titel": "Stem voor of tegen",
-      "tekst": "Elke motie is samengevat in begrijpelijke taal, met argumenten voor en tegen uit het Kamerdebat of andere publieke uitingen. Je stemt zonder account."
+      "tekst": "Elke motie is samengevat in begrijpelijke taal, met de belangrijkste argumenten voor en tegen. Bij elk argument zie je de bron. Geen mening? Sla de motie over en stem later alsnog. Je stemt zonder account."
     },
     "stap3": {
       "titel": "Vergelijk met de Kamer",
-      "tekst": "Direct na je stem zie je hoe de Tweede Kamer stemde en welke partijen het met je eens waren. Zo zie je gaandeweg met wie je écht het best matcht."
+      "tekst": "Direct na je stem zie je hoe de Tweede Kamer stemde, welke partijen het met je eens waren en hoe andere Mootsie-stemmers stemden. Zo zie je gaandeweg met wie je écht het best matcht."
     }
   },
   "match": {
     "label": "Politieke match",
     "titel": "Ontdek waar je écht staat",
-    "tekst": "Zie welke partijen het vaakst stemmen zoals jij. Je match verandert mee met elke stem die je uitbrengt. Niet op basis van stellingen, maar op basis van stemmingen die echt in de Tweede Kamer plaatsvonden. De uitkomst kan je zomaar verrassen.",
+    "tekst": "Zie welke partijen het vaakst stemmen zoals jij. Je match verandert mee met elke stem die je uitbrengt en wordt op je eigen telefoon uitgerekend. Niet op basis van campagnepraat, maar op basis van stemmingen die echt in de Tweede Kamer plaatsvonden. De uitkomst kan je zomaar verrassen.",
     "kaart_titel": "Jouw politieke match",
     "kaart_tekst": "Partijen die het vaakst stemmen zoals jij"
   },
@@ -80,16 +82,16 @@
     "label": "De uitgangspunten",
     "titel": "Neutraal, veilig en zorgvuldig geselecteerd",
     "punt1": {
-      "titel": "Beide kanten van het verhaal",
-      "tekst": "Mootsie is politiek neutraal. Bij elke motie staan de argumenten voor en tegen, zoals ze in een Kamerdebat of in andere publieke uitingen zijn genoemd."
+      "titel": "Beide kanten, met bronnen",
+      "tekst": "Mootsie is politiek neutraal. Bij elke motie staan de argumenten voor en tegen, zoals ze in een Kamerdebat of in andere publieke uitingen zijn genoemd, met de bron erbij."
     },
     "punt2": {
-      "titel": "Zonder account, opgeslagen in Nederland",
-      "tekst": "Je stemt zonder account, naam of e-mailadres. Je gegevens worden in Nederland opgeslagen en je kunt ze op elk moment zelf wissen."
+      "titel": "Geen account, je stemmen op je telefoon",
+      "tekst": "Je stemt zonder account, naam of e-mailadres. Je stemmen en je match blijven op je telefoon, dus we kunnen nooit weten hoe jij stemt."
     },
     "punt3": {
       "titel": "Een selectie per week",
-      "tekst": "Mootsie selecteert elke week de moties die je te zien krijgt. Bij nieuwe moties krijg je maximaal enkele keren per week een melding."
+      "tekst": "Mootsie selecteert elke week de moties die je te zien krijgt. Bij nieuwe moties krijg je maximaal één keer per week een melding."
     }
   },
   "over": {
@@ -116,7 +118,6 @@
   },
   "voet": {
     "copyright": "© 2026 Mootsie",
-    "gegevens": "Je gegevens worden in Nederland opgeslagen",
     "contact_tekst": "Contact opnemen? Stuur ons een mailtje op",
     "contact_email": "hello@civinc.co"
   }
