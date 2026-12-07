@@ -25,7 +25,7 @@ Teksten beheer je via [Pages CMS](https://app.pagescms.org): inloggen met GitHub
 ## Niet in het CMS
 - De privacyverklaring (`public/privacy/index.html` en de pdf). Dat is een juridische tekst met een
   versienummer; pas pagina en pdf samen aan.
-- De regel "Mootsie is gebouwd door Civinc, in samenwerking met Check je stem", de percentages in
+- De regel "Mootsie is gebouwd door Stichting Civinc, in samenwerking met Check je stem", de percentages in
   het matchvoorbeeld, de video en het deelplaatje (`public/og-image.jpg`).
 
 ## Eenmalig instellen

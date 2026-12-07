@@ -67,6 +67,7 @@ content:
           - { name: hoe, label: Link 1, type: string, required: true }
           - { name: uitgangspunten, label: Link 2, type: string, required: true }
           - { name: over, label: Link 3, type: string, required: true }
+          - { name: privacy, label: Link naar de privacypagina, type: string, required: true }
           - { name: download, label: Zwarte knop, type: string, required: true }
 
       - name: hero
@@ -83,7 +84,6 @@ content:
             required: true
           - { name: punt1, label: Vinkje 1, type: string, required: true }
           - { name: punt2, label: Vinkje 2, type: string, required: true }
-          - { name: punt3, label: Vinkje 3, type: string, required: true }
 
       - name: demo
         label: Voorbeeldmotie in de telefoon
@@ -136,13 +136,15 @@ content:
             fields:
               - { name: titel, label: Kop, type: string, required: true }
               - { name: tekst, label: Tekst, type: text, required: true }
-              - { name: label, label: Wit labeltje onderaan, type: string, required: true }
+              - { name: proces1, label: Labeltje 1 onderaan, type: string, required: true }
+              - { name: proces2, label: Labeltje 2 onderaan, type: string, required: true }
+              - { name: proces3, label: Labeltje 3 onderaan, type: string, required: true }
           - { name: stap2, label: Stap 2, component: kopTekst }
           - { name: stap3, label: Stap 3, component: kopTekst }
 
       - name: match
         label: Politieke match
-        description: De percentages van Partij A, B en C staan vast in de pagina.
+        description: De percentages van Partij A, B en C en de themalabels staan vast in de pagina.
         type: object
         fields:
           - { name: label, label: Kleine regel boven de kop, type: string, required: true }
@@ -185,10 +187,9 @@ content:
 
       - name: voet
         label: Voettekst
-        description: De regel "Mootsie is gebouwd door Civinc, in samenwerking met Check je stem" staat vast in de pagina.
+        description: De regel "Mootsie is gebouwd door Stichting Civinc, in samenwerking met Check je stem" staat vast in de pagina.
         type: object
         fields:
           - { name: copyright, label: Copyrightregel, type: string, required: true }
-          - { name: gegevens, label: Regel over gegevens, type: string, required: true }
           - { name: contact_tekst, label: Contactregel (zonder het e-mailadres), type: string, required: true }
           - { name: contact_email, label: E-mailadres, type: string, required: true }
