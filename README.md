@@ -34,3 +34,7 @@ Teksten beheer je via [Pages CMS](https://app.pagescms.org): inloggen met GitHub
 2. Netlify › Build hooks: maak een hook aan en zet de URL als secret `NETLIFY_BUILD_HOOK`
    in GitHub (Settings › Secrets and variables › Actions).
 3. Pages CMS: log in op app.pagescms.org en open deze repository.
+
+## Links per motie
+
+De deelknop in de app deelt links als `mootsie.nl/motie/<id>`. Met de app geïnstalleerd opent de telefoon die motie in de app. Zonder app stuurt `netlify.toml` de bezoeker door naar de homepage. Welke apps die links mogen openen, staat in `public/.well-known/apple-app-site-association` (iOS) en `public/.well-known/assetlinks.json` (Android).
