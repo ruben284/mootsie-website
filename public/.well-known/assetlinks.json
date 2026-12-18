@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "nl.mootsie.app",
+      "sha256_cert_fingerprints": [
+        "78:FD:DD:C4:7E:D9:DA:83:60:E7:53:BE:35:E1:9F:F7:A1:63:08:9A:6F:12:1A:8B:01:E2:80:3B:AA:66:E1:BA",
+        "69:1E:49:20:D7:A6:E1:2A:8F:AF:41:16:57:49:89:11:87:49:E0:A0:24:8D:E0:9A:9F:90:72:36:32:E1:85:93",
+        "5F:9C:4B:C6:40:E5:9A:BD:EE:02:94:4B:3C:8F:CC:6D:99:6C:E9:1B:E0:A8:03:21:98:50:A1:C8:5D:49:CA:30"
+      ]
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["7TSK7295ZY.nl.mootsie.app", "7TSK7295ZY.nl.mootsie.app.staging"],
+        "components": [
+          { "/": "/motie/*", "comment": "Een gedeelde motie opent in de app" }
+        ]
+      }
+    ]
+  }
+}

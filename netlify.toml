@@ -8,3 +8,17 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Links per motie (mootsie.nl/motie/<id>) uit de deelknop in de app. Met de app geïnstalleerd
+# opent de telefoon de motie in de app; zonder app komt de bezoeker op de homepage.
+[[redirects]]
+  from = "/motie/*"
+  to = "/"
+  status = 302
+
+# iOS leest dit bestand om te weten dat de app links van mootsie.nl mag openen. Het heeft geen
+# extensie, dus het type staat hier.
+[[headers]]
+  for = "/.well-known/apple-app-site-association"
+  [headers.values]
+    Content-Type = "application/json"
